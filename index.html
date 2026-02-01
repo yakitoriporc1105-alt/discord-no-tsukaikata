@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Discord運用ルール（porc）</title>
+  <style>
+    :root{
+      --bg:#f8fafc;
+      --card:#ffffff;
+      --card2:#f1f5f9;
+      --text:#1e293b;
+      --muted:#64748b;
+      --line:#e2e8f0;
+      --accent:#16a34a;
+      --warn:#d97706;
+      --danger:#dc2626;
+      --chip:#f1f5f9;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; padding:24px;
+      font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+      background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+      color:var(--text);
+      font-size:15px;
+    }
+    .wrap{max-width:900px; margin:0 auto}
+    .hero{
+      background: linear-gradient(135deg, rgba(22,163,74,.12), rgba(59,130,246,.08));
+      border:1px solid var(--line);
+      border-radius:16px;
+      padding:20px 20px 18px;
+      margin-bottom:16px;
+    }
+    h1{font-size:22px; margin:0 0 8px; color:#0f172a}
+    .sub{color:var(--muted); line-height:1.7; font-size:15px; margin:0}
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:14px;
+      margin-top:14px;
+    }
+    @media(min-width:820px){
+      .grid{grid-template-columns: 1fr 1fr;}
+    }
+    .card{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:14px;
+      padding:16px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+    .card h2{
+      font-size:17px; margin:0 0 12px;
+      display:flex; align-items:center; gap:8px;
+      color:#0f172a;
+    }
+    .badge{
+      display:inline-flex; align-items:center; justify-content:center;
+      background:var(--chip);
+      border:1px solid var(--line);
+      padding:4px 10px;
+      border-radius:999px;
+      font-size:13px;
+      color:var(--muted);
+      white-space:nowrap;
+    }
+    ul{margin:12px 0 0 18px; padding:0}
+    li{margin:8px 0; line-height:1.7; font-size:15px}
+    .rule{
+      border-left:3px solid var(--accent);
+      padding-left:12px;
+      margin-top:10px;
+      font-size:15px;
+    }
+    .note{
+      border-left:3px solid var(--warn);
+      padding-left:12px;
+      margin-top:10px;
+      color:var(--text);
+      font-size:15px;
+    }
+    .danger{
+      border-left:3px solid var(--danger);
+      padding-left:12px;
+      margin-top:10px;
+      color:var(--text);
+      font-size:15px;
+    }
+    .steps{
+      margin-top:12px;
+      display:grid;
+      gap:10px;
+    }
+    .step{
+      background:var(--card2);
+      border:1px dashed var(--line);
+      border-radius:12px;
+      padding:12px 12px;
+      font-size:15px;
+    }
+    .step b{color:#0f172a}
+    .example{
+      margin-top:12px;
+      background:var(--card2);
+      border:1px solid var(--line);
+      border-radius:12px;
+      padding:12px;
+      font-size:15px;
+      color:var(--text);
+      white-space:pre-wrap;
+      line-height:1.7;
+    }
+    .footer{
+      margin-top:16px;
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.7;
+      text-align:center;
+    }
+    .footer b{color:#0f172a}
+    .kicker{
+      margin-top:12px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+    }
+    .kicker .badge{color:#475569}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <h1>Discord運用ルール（店のルール／業務連絡）</h1>
+      <p class="sub">
+        店のルールや業務連絡は、このDiscordで管理します。<br>
+        みんなが安心して働けるようにルールを可視化し、より良いサービスにつなげるためのツールです。ご協力お願いします。
+      </p>
+      <div class="kicker">
+        <span class="badge">対象：全スタッフ</span>
+        <span class="badge">目的：ルールの統一／伝達ミス防止／見返せる状態を作る</span>
+      </div>
+    </div>
+
+    <div class="grid">
+      <!-- 全スタッフ向け -->
+      <section class="card">
+        <h2>✅ 全スタッフのルール <span class="badge">必須</span></h2>
+
+        <div class="rule">
+          <b>出勤前に必ず確認 → 確認後はリアクション（スタンプ）を押す</b><br>
+          リアクションがない場合は「未確認」と判断します。
+        </div>
+
+        <ul>
+          <li>#業務連絡 で「今日〜直近で必要な情報」を必ず確認</li>
+          <li>不明点はそのままにせず、店長／現場長へ質問</li>
+          <li>ルールは「読んだつもり」を防ぐため、確認の合図が必要です</li>
+        </ul>
+
+        <div class="note">
+          <b>ポイント：</b>Discordは「後から見返せる」ことが強みです。口頭・LINEだけで完結させません。
+        </div>
+      </section>
+
+      <!-- 投稿する人向け -->
+      <section class="card">
+        <h2>📝 投稿する人の使い方 <span class="badge">運用ルール</span></h2>
+
+        <div class="steps">
+          <div class="step">
+            <b>① まずは #業務連絡 に投稿</b><br>
+            新しく案内したい内容は、最初にここへ。
+          </div>
+          <div class="step">
+            <b>② 後日「ルール化」するなら、内容をまとめて各カテゴリーへ</b><br>
+            誰が読んでも同じ判断になるように、短く整理して残す。
+          </div>
+          <div class="step">
+            <b>③ 当日で完結する内容は、まとめ不要</b><br>
+            例：本日タイミーさん入ります／今日だけの変更 など
+          </div>
+        </div>
+
+        <div class="danger">
+          <b>注意：</b>永続的に残すべき内容（今後も繰り返す内容）は、必ず「ルール化」してください。
+        </div>
+      </section>
+
+      <!-- ルール化の考え方 -->
+      <section class="card">
+        <h2>📌 「ルール化」する基準 <span class="badge">判断ルール</span></h2>
+        <ul>
+          <li><b>繰り返し起きる</b>（毎週／毎月／定期的に起きる）</li>
+          <li><b>人によって判断がブレる</b>（やり方が統一されていない）</li>
+          <li><b>お客様満足・安全・クレームに直結</b>（接客・提供・衛生・会計など）</li>
+          <li><b>新人が迷う</b>（聞かないと分からない）</li>
+        </ul>
+        <div class="note">
+          <b>目標：</b>「誰が見ても同じ行動ができる」状態を作る。
+        </div>
+      </section>
+
+      <!-- カテゴリーの使い分け -->
+      <section class="card">
+        <h2>🗂️ カテゴリーの使い分け <span class="badge">例</span></h2>
+        <ul>
+          <li><b>ホール</b>：テーブルセッティング／接客のルール改正 など</li>
+          <li><b>キッチン</b>：新メニュー／仕込み・提供オペレーション など</li>
+          <li><b>その他</b>：どこのカテゴリーにも属さない全体ルール など</li>
+        </ul>
+
+        <div class="rule">
+          <b>例：</b>新メニューを出す場合<br>
+          ① 事前に #業務連絡 で案内 → ② 内容をまとめて「キッチン」に投稿（ルール化）
+        </div>
+      </section>
+    </div>
+
+    <!-- 投稿テンプレ -->
+    <section class="card" style="margin-top:14px;">
+      <h2>✍️ 投稿テンプレ（コピペ用） <span class="badge">おすすめ</span></h2>
+
+      <div class="example">【タイトル】（例：テーブルセッティング改正）
+
+■結論（何が変わる？）
+・
+
+■対象（誰が？いつから？）
+・
+
+■手順（1〜3で短く）
+1.
+2.
+3.
+
+■注意点（ミスが起きやすい所）
+・
+
+■確認方法（確認したらリアクション）
+・この投稿を確認したらリアクションお願いします</div>
+    </section>
+
+    <div class="footer">
+      最後に：Discordは「責めるため」ではなく、<b>みんなが安心して働くために整える道具</b>です。<br>
+      全員で同じ情報を持って、同じ基準で動ける店にしていきましょう。
+    </div>
+  </div>
+</body>
+</html>
